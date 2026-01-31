@@ -1,3 +1,10 @@
 "inicio" 
+<<<<<<< HEAD
 "cambio en main 1 (azul)" 
 "cambio en main 2 (azul)" 
+=======
+"cambio en rama -002 (verde) 1" 
+"cambio en rama -001 (morado) 1" 
+"cambio en rama -003 (morado) 1" 
+>>>>>>> fac/120213tn003-003
+"cambio en rama -002 (verde) 2" 
